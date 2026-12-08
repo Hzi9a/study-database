@@ -1,0 +1,196 @@
+iso2,iso3,name,subjects,lower_secondary,upper_secondary,secondary
+AD,AND,Andorra,0,0,0,0
+AE,ARE,United Arab Emirates,0,0,0,0
+AF,AFG,Afghanistan,0,0,0,0
+AG,ATG,Antigua and Barbuda,28,0,28,0
+AL,ALB,Albania,0,0,0,0
+AM,ARM,Armenia,9,5,4,0
+AO,AGO,Angola,0,0,0,0
+AR,ARG,Argentina,0,0,0,0
+AT,AUT,Austria,3,0,3,0
+AU,AUS,Australia,13,8,5,0
+AZ,AZE,Azerbaijan,0,0,0,0
+BA,BIH,Bosnia and Herzegovina,0,0,0,0
+BB,BRB,Barbados,28,0,28,0
+BD,BGD,Bangladesh,6,0,0,6
+BE,BEL,Belgium,5,3,0,2
+BF,BFA,Burkina Faso,0,0,0,0
+BG,BGR,Bulgaria,8,0,0,8
+BH,BHR,Bahrain,0,0,0,0
+BI,BDI,Burundi,0,0,0,0
+BJ,BEN,Benin,0,0,0,0
+BN,BRN,Brunei Darussalam,3,0,3,0
+BO,BOL,Bolivia (Plurinational State of),0,0,0,0
+BR,BRA,Brazil,12,0,12,0
+BS,BHS,Bahamas,28,0,28,0
+BT,BTN,Bhutan,15,0,0,15
+BW,BWA,Botswana,0,0,0,0
+BY,BLR,Belarus,0,0,0,0
+BZ,BLZ,Belize,28,0,28,0
+CA,CAN,Canada,10,0,10,0
+CD,COD,Democratic Republic of the Congo,0,0,0,0
+CF,CAF,Central African Republic,0,0,0,0
+CG,COG,Congo,0,0,0,0
+CH,CHE,Switzerland,0,0,0,0
+CI,CIV,Cote d'Ivoire,6,0,0,6
+CL,CHL,Chile,7,0,7,0
+CM,CMR,Cameroon,0,0,0,0
+CN,CHN,China,15,1,14,0
+CO,COL,Colombia,0,0,0,0
+CR,CRI,Costa Rica,0,0,0,0
+CU,CUB,Cuba,0,0,0,0
+CV,CPV,Cabo Verde,0,0,0,0
+CY,CYP,Cyprus,0,0,0,0
+CZ,CZE,Czechia,15,15,0,0
+DE,DEU,Germany,13,0,0,13
+DJ,DJI,Djibouti,0,0,0,0
+DK,DNK,Denmark,0,0,0,0
+DM,DMA,Dominica,28,0,28,0
+DO,DOM,Dominican Republic,0,0,0,0
+DZ,DZA,Algeria,1,0,0,1
+EC,ECU,Ecuador,0,0,0,0
+EE,EST,Estonia,0,0,0,0
+EG,EGY,Egypt,1,0,0,1
+ER,ERI,Eritrea,0,0,0,0
+ES,ESP,Spain,66,22,44,0
+ET,ETH,Ethiopia,26,12,14,0
+FI,FIN,Finland,0,0,0,0
+FJ,FJI,Fiji,0,0,0,0
+FM,FSM,Micronesia (Federated States of),0,0,0,0
+FR,FRA,France,12,0,0,12
+GA,GAB,Gabon,0,0,0,0
+GB,GBR,United Kingdom of Great Britain and Northern Ireland,15,13,2,0
+GD,GRD,Grenada,28,0,28,0
+GE,GEO,Georgia,0,0,0,0
+GH,GHA,Ghana,4,0,4,0
+GM,GMB,Gambia,0,0,0,0
+GN,GIN,Guinea,0,0,0,0
+GQ,GNQ,Equatorial Guinea,0,0,0,0
+GR,GRC,Greece,3,3,0,0
+GT,GTM,Guatemala,0,0,0,0
+GW,GNB,Guinea-Bissau,0,0,0,0
+GY,GUY,Guyana,28,0,28,0
+HN,HND,Honduras,0,0,0,0
+HR,HRV,Croatia,22,0,0,22
+HT,HTI,Haiti,0,0,0,0
+HU,HUN,Hungary,4,0,0,4
+ID,IDN,Indonesia,4,0,0,4
+IE,IRL,Ireland,0,0,0,0
+IL,ISR,Israel,7,0,7,0
+IN,IND,India,39,14,25,0
+IQ,IRQ,Iraq,0,0,0,0
+IR,IRN,Iran (Islamic Republic of),0,0,0,0
+IS,ISL,Iceland,0,0,0,0
+IT,ITA,Italy,14,0,14,0
+JM,JAM,Jamaica,26,6,20,0
+JO,JOR,Jordan,13,0,13,0
+JP,JPN,Japan,16,12,4,0
+KE,KEN,Kenya,0,0,0,0
+KG,KGZ,Kyrgyzstan,0,0,0,0
+KH,KHM,Cambodia,0,0,0,0
+KI,KIR,Kiribati,0,0,0,0
+KM,COM,Comoros,0,0,0,0
+KN,KNA,Saint Kitts and Nevis,28,0,28,0
+KP,PRK,Democratic People's Republic of Korea,3,0,0,3
+KR,KOR,Republic of Korea,11,0,11,0
+KW,KWT,Kuwait,7,0,0,7
+KZ,KAZ,Kazakhstan,9,9,0,0
+LA,LAO,Lao People's Democratic Republic,0,0,0,0
+LB,LBN,Lebanon,0,0,0,0
+LC,LCA,Saint Lucia,28,0,28,0
+LI,LIE,Liechtenstein,0,0,0,0
+LK,LKA,Sri Lanka,0,0,0,0
+LR,LBR,Liberia,0,0,0,0
+LS,LSO,Lesotho,0,0,0,0
+LT,LTU,Lithuania,2,2,0,0
+LU,LUX,Luxembourg,0,0,0,0
+LV,LVA,Latvia,1,0,0,1
+LY,LBY,Libya,0,0,0,0
+MA,MAR,Morocco,6,0,6,0
+MC,MCO,Monaco,0,0,0,0
+MD,MDA,Republic of Moldova,0,0,0,0
+ME,MNE,Montenegro,0,0,0,0
+MG,MDG,Madagascar,0,0,0,0
+MH,MHL,Marshall Islands,0,0,0,0
+MK,MKD,North Macedonia,0,0,0,0
+ML,MLI,Mali,0,0,0,0
+MM,MMR,Myanmar,39,15,24,0
+MN,MNG,Mongolia,0,0,0,0
+MR,MRT,Mauritania,0,0,0,0
+MT,MLT,Malta,2,0,0,2
+MU,MUS,Mauritius,21,21,0,0
+MV,MDV,Maldives,0,0,0,0
+MW,MWI,Malawi,5,0,0,5
+MX,MEX,Mexico,9,3,6,0
+MY,MYS,Malaysia,7,0,0,7
+MZ,MOZ,Mozambique,0,0,0,0
+NA,NAM,Namibia,0,0,0,0
+NE,NER,Niger,0,0,0,0
+NG,NGA,Nigeria,26,11,15,0
+NI,NIC,Nicaragua,0,0,0,0
+NL,NLD,Netherlands,29,16,13,0
+NO,NOR,Norway,6,6,0,0
+NP,NPL,Nepal,0,0,0,0
+NR,NRU,Nauru,0,0,0,0
+NZ,NZL,New Zealand,69,0,69,0
+OM,OMN,Oman,0,0,0,0
+PA,PAN,Panama,15,15,0,0
+PE,PER,Peru,9,0,0,9
+PG,PNG,Papua New Guinea,0,0,0,0
+PH,PHL,Philippines,30,8,22,0
+PK,PAK,Pakistan,13,9,4,0
+PL,POL,Poland,14,14,0,0
+PS,PSE,State of Palestine,0,0,0,0
+PT,PRT,Portugal,5,0,0,5
+PW,PLW,Palau,0,0,0,0
+PY,PRY,Paraguay,0,0,0,0
+QA,QAT,Qatar,0,0,0,0
+RO,ROU,Romania,11,0,11,0
+RS,SRB,Serbia,18,0,0,18
+RU,RUS,Russian Federation,0,0,0,0
+RW,RWA,Rwanda,0,0,0,0
+SA,SAU,Saudi Arabia,11,0,0,11
+SB,SLB,Solomon Islands,0,0,0,0
+SC,SYC,Seychelles,0,0,0,0
+SD,SDN,Sudan,4,0,4,0
+SE,SWE,Sweden,7,0,7,0
+SG,SGP,Singapore,17,15,2,0
+SI,SVN,Slovenia,14,14,0,0
+SK,SVK,Slovakia,3,0,0,3
+SL,SLE,Sierra Leone,0,0,0,0
+SM,SMR,San Marino,0,0,0,0
+SN,SEN,Senegal,0,0,0,0
+SO,SOM,Somalia,11,0,0,11
+SR,SUR,Suriname,0,0,0,0
+SS,SSD,South Sudan,9,0,0,9
+ST,STP,Sao Tome and Principe,0,0,0,0
+SV,SLV,El Salvador,0,0,0,0
+SY,SYR,Syrian Arab Republic,0,0,0,0
+SZ,SWZ,Eswatini,0,0,0,0
+TD,TCD,Chad,0,0,0,0
+TG,TGO,Togo,0,0,0,0
+TH,THA,Thailand,0,0,0,0
+TJ,TJK,Tajikistan,0,0,0,0
+TL,TLS,Timor-Leste,0,0,0,0
+TM,TKM,Turkmenistan,0,0,0,0
+TN,TUN,Tunisia,0,0,0,0
+TO,TON,Tonga,0,0,0,0
+TR,TUR,Türkiye,23,0,0,23
+TT,TTO,Trinidad and Tobago,28,0,28,0
+TV,TUV,Tuvalu,0,0,0,0
+TZ,TZA,United Republic of Tanzania,21,21,0,0
+UA,UKR,Ukraine,0,0,0,0
+UG,UGA,Uganda,0,0,0,0
+US,USA,United States of America,15,0,15,0
+UY,URY,Uruguay,0,0,0,0
+UZ,UZB,Uzbekistan,0,0,0,0
+VA,VAT,Holy See,0,0,0,0
+VC,VCT,Saint Vincent and the Grenadines,28,0,28,0
+VE,VEN,Venezuela (Bolivarian Republic of),4,4,0,0
+VN,VNM,Viet Nam,10,10,0,0
+VU,VUT,Vanuatu,0,0,0,0
+WS,WSM,Samoa,0,0,0,0
+YE,YEM,Yemen,0,0,0,0
+ZA,ZAF,South Africa,0,0,0,0
+ZM,ZMB,Zambia,0,0,0,0
+ZW,ZWE,Zimbabwe,8,0,0,8

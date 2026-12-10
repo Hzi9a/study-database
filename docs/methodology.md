@@ -61,6 +61,13 @@ article on the retrieval date.
   with a track label.
 - "Secondary" is used when a source does not split lower/upper secondary.
 
+## LIFE-OS compatibility
+
+The LIFE-OS export (`dist/lifeos.sql`) is generated from the same CSV. It maps
+`lower_secondary`, `upper_secondary`, and `secondary` to the app's grade rows.
+It does not invent lessons: the `lessons` table is empty on purpose. The app
+imports subject names only and lets the learner build the topic tree.
+
 ## Rebuilding
 
 ```sh

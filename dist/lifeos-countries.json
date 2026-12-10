@@ -1,0 +1,1806 @@
+{
+ "meta": {
+  "countries_total": 195,
+  "countries_covered": 82,
+  "subjects": 1245
+ },
+ "countries": [
+  {
+   "iso2": "AD",
+   "name": "Andorra",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "AE",
+   "name": "United Arab Emirates",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "AF",
+   "name": "Afghanistan",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "AG",
+   "name": "Antigua and Barbuda",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "AL",
+   "name": "Albania",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "AM",
+   "name": "Armenia",
+   "aliases": [],
+   "subjects": 9,
+   "lower_secondary": 5,
+   "upper_secondary": 4,
+   "secondary": 0
+  },
+  {
+   "iso2": "AO",
+   "name": "Angola",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "AR",
+   "name": "Argentina",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "AT",
+   "name": "Austria",
+   "aliases": [],
+   "subjects": 3,
+   "lower_secondary": 0,
+   "upper_secondary": 3,
+   "secondary": 0
+  },
+  {
+   "iso2": "AU",
+   "name": "Australia",
+   "aliases": [],
+   "subjects": 13,
+   "lower_secondary": 8,
+   "upper_secondary": 5,
+   "secondary": 0
+  },
+  {
+   "iso2": "AZ",
+   "name": "Azerbaijan",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "BA",
+   "name": "Bosnia and Herzegovina",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "BB",
+   "name": "Barbados",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "BD",
+   "name": "Bangladesh",
+   "aliases": [],
+   "subjects": 6,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 6
+  },
+  {
+   "iso2": "BE",
+   "name": "Belgium",
+   "aliases": [],
+   "subjects": 5,
+   "lower_secondary": 3,
+   "upper_secondary": 0,
+   "secondary": 2
+  },
+  {
+   "iso2": "BF",
+   "name": "Burkina Faso",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "BG",
+   "name": "Bulgaria",
+   "aliases": [],
+   "subjects": 8,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 8
+  },
+  {
+   "iso2": "BH",
+   "name": "Bahrain",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "BI",
+   "name": "Burundi",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "BJ",
+   "name": "Benin",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "BN",
+   "name": "Brunei Darussalam",
+   "aliases": [
+    "Brunei"
+   ],
+   "subjects": 3,
+   "lower_secondary": 0,
+   "upper_secondary": 3,
+   "secondary": 0
+  },
+  {
+   "iso2": "BO",
+   "name": "Bolivia (Plurinational State of)",
+   "aliases": [
+    "Bolivia"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "BR",
+   "name": "Brazil",
+   "aliases": [],
+   "subjects": 12,
+   "lower_secondary": 0,
+   "upper_secondary": 12,
+   "secondary": 0
+  },
+  {
+   "iso2": "BS",
+   "name": "Bahamas",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "BT",
+   "name": "Bhutan",
+   "aliases": [],
+   "subjects": 15,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 15
+  },
+  {
+   "iso2": "BW",
+   "name": "Botswana",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "BY",
+   "name": "Belarus",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "BZ",
+   "name": "Belize",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "CA",
+   "name": "Canada",
+   "aliases": [],
+   "subjects": 10,
+   "lower_secondary": 0,
+   "upper_secondary": 10,
+   "secondary": 0
+  },
+  {
+   "iso2": "CD",
+   "name": "Democratic Republic of the Congo",
+   "aliases": [
+    "Congo (Democratic Republic of the)"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CF",
+   "name": "Central African Republic",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CG",
+   "name": "Congo",
+   "aliases": [
+    "Congo (Brazzaville)"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CH",
+   "name": "Switzerland",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CI",
+   "name": "Cote d'Ivoire",
+   "aliases": [
+    "Ivory Coast"
+   ],
+   "subjects": 6,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 6
+  },
+  {
+   "iso2": "CL",
+   "name": "Chile",
+   "aliases": [],
+   "subjects": 7,
+   "lower_secondary": 0,
+   "upper_secondary": 7,
+   "secondary": 0
+  },
+  {
+   "iso2": "CM",
+   "name": "Cameroon",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CN",
+   "name": "China",
+   "aliases": [],
+   "subjects": 15,
+   "lower_secondary": 1,
+   "upper_secondary": 14,
+   "secondary": 0
+  },
+  {
+   "iso2": "CO",
+   "name": "Colombia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CR",
+   "name": "Costa Rica",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CU",
+   "name": "Cuba",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CV",
+   "name": "Cabo Verde",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CY",
+   "name": "Cyprus",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "CZ",
+   "name": "Czechia",
+   "aliases": [],
+   "subjects": 15,
+   "lower_secondary": 15,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "DE",
+   "name": "Germany",
+   "aliases": [],
+   "subjects": 13,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 13
+  },
+  {
+   "iso2": "DJ",
+   "name": "Djibouti",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "DK",
+   "name": "Denmark",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "DM",
+   "name": "Dominica",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "DO",
+   "name": "Dominican Republic",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "DZ",
+   "name": "Algeria",
+   "aliases": [],
+   "subjects": 1,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 1
+  },
+  {
+   "iso2": "EC",
+   "name": "Ecuador",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "EE",
+   "name": "Estonia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "EG",
+   "name": "Egypt",
+   "aliases": [],
+   "subjects": 1,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 1
+  },
+  {
+   "iso2": "ER",
+   "name": "Eritrea",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "ES",
+   "name": "Spain",
+   "aliases": [],
+   "subjects": 66,
+   "lower_secondary": 22,
+   "upper_secondary": 44,
+   "secondary": 0
+  },
+  {
+   "iso2": "ET",
+   "name": "Ethiopia",
+   "aliases": [],
+   "subjects": 26,
+   "lower_secondary": 12,
+   "upper_secondary": 14,
+   "secondary": 0
+  },
+  {
+   "iso2": "FI",
+   "name": "Finland",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "FJ",
+   "name": "Fiji",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "FM",
+   "name": "Micronesia (Federated States of)",
+   "aliases": [
+    "Micronesia"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "FR",
+   "name": "France",
+   "aliases": [],
+   "subjects": 12,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 12
+  },
+  {
+   "iso2": "GA",
+   "name": "Gabon",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "GB",
+   "name": "United Kingdom of Great Britain and Northern Ireland",
+   "aliases": [
+    "United Kingdom"
+   ],
+   "subjects": 15,
+   "lower_secondary": 13,
+   "upper_secondary": 2,
+   "secondary": 0
+  },
+  {
+   "iso2": "GD",
+   "name": "Grenada",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "GE",
+   "name": "Georgia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "GH",
+   "name": "Ghana",
+   "aliases": [],
+   "subjects": 4,
+   "lower_secondary": 0,
+   "upper_secondary": 4,
+   "secondary": 0
+  },
+  {
+   "iso2": "GM",
+   "name": "Gambia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "GN",
+   "name": "Guinea",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "GQ",
+   "name": "Equatorial Guinea",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "GR",
+   "name": "Greece",
+   "aliases": [],
+   "subjects": 3,
+   "lower_secondary": 3,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "GT",
+   "name": "Guatemala",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "GW",
+   "name": "Guinea-Bissau",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "GY",
+   "name": "Guyana",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "HN",
+   "name": "Honduras",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "HR",
+   "name": "Croatia",
+   "aliases": [],
+   "subjects": 22,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 22
+  },
+  {
+   "iso2": "HT",
+   "name": "Haiti",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "HU",
+   "name": "Hungary",
+   "aliases": [],
+   "subjects": 4,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 4
+  },
+  {
+   "iso2": "ID",
+   "name": "Indonesia",
+   "aliases": [],
+   "subjects": 4,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 4
+  },
+  {
+   "iso2": "IE",
+   "name": "Ireland",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "IL",
+   "name": "Israel",
+   "aliases": [],
+   "subjects": 7,
+   "lower_secondary": 0,
+   "upper_secondary": 7,
+   "secondary": 0
+  },
+  {
+   "iso2": "IN",
+   "name": "India",
+   "aliases": [],
+   "subjects": 39,
+   "lower_secondary": 14,
+   "upper_secondary": 25,
+   "secondary": 0
+  },
+  {
+   "iso2": "IQ",
+   "name": "Iraq",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "IR",
+   "name": "Iran (Islamic Republic of)",
+   "aliases": [
+    "Iran"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "IS",
+   "name": "Iceland",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "IT",
+   "name": "Italy",
+   "aliases": [],
+   "subjects": 14,
+   "lower_secondary": 0,
+   "upper_secondary": 14,
+   "secondary": 0
+  },
+  {
+   "iso2": "JM",
+   "name": "Jamaica",
+   "aliases": [],
+   "subjects": 26,
+   "lower_secondary": 6,
+   "upper_secondary": 20,
+   "secondary": 0
+  },
+  {
+   "iso2": "JO",
+   "name": "Jordan",
+   "aliases": [],
+   "subjects": 13,
+   "lower_secondary": 0,
+   "upper_secondary": 13,
+   "secondary": 0
+  },
+  {
+   "iso2": "JP",
+   "name": "Japan",
+   "aliases": [],
+   "subjects": 16,
+   "lower_secondary": 12,
+   "upper_secondary": 4,
+   "secondary": 0
+  },
+  {
+   "iso2": "KE",
+   "name": "Kenya",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "KG",
+   "name": "Kyrgyzstan",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "KH",
+   "name": "Cambodia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "KI",
+   "name": "Kiribati",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "KM",
+   "name": "Comoros",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "KN",
+   "name": "Saint Kitts and Nevis",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "KP",
+   "name": "Democratic People's Republic of Korea",
+   "aliases": [
+    "Korea (North)"
+   ],
+   "subjects": 3,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 3
+  },
+  {
+   "iso2": "KR",
+   "name": "Republic of Korea",
+   "aliases": [
+    "Korea (South)"
+   ],
+   "subjects": 11,
+   "lower_secondary": 0,
+   "upper_secondary": 11,
+   "secondary": 0
+  },
+  {
+   "iso2": "KW",
+   "name": "Kuwait",
+   "aliases": [],
+   "subjects": 7,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 7
+  },
+  {
+   "iso2": "KZ",
+   "name": "Kazakhstan",
+   "aliases": [],
+   "subjects": 9,
+   "lower_secondary": 9,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "LA",
+   "name": "Lao People's Democratic Republic",
+   "aliases": [
+    "Laos"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "LB",
+   "name": "Lebanon",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "LC",
+   "name": "Saint Lucia",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "LI",
+   "name": "Liechtenstein",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "LK",
+   "name": "Sri Lanka",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "LR",
+   "name": "Liberia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "LS",
+   "name": "Lesotho",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "LT",
+   "name": "Lithuania",
+   "aliases": [],
+   "subjects": 2,
+   "lower_secondary": 2,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "LU",
+   "name": "Luxembourg",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "LV",
+   "name": "Latvia",
+   "aliases": [],
+   "subjects": 1,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 1
+  },
+  {
+   "iso2": "LY",
+   "name": "Libya",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MA",
+   "name": "Morocco",
+   "aliases": [],
+   "subjects": 6,
+   "lower_secondary": 0,
+   "upper_secondary": 6,
+   "secondary": 0
+  },
+  {
+   "iso2": "MC",
+   "name": "Monaco",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MD",
+   "name": "Republic of Moldova",
+   "aliases": [
+    "Moldova"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "ME",
+   "name": "Montenegro",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MG",
+   "name": "Madagascar",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MH",
+   "name": "Marshall Islands",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MK",
+   "name": "North Macedonia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "ML",
+   "name": "Mali",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MM",
+   "name": "Myanmar",
+   "aliases": [],
+   "subjects": 39,
+   "lower_secondary": 15,
+   "upper_secondary": 24,
+   "secondary": 0
+  },
+  {
+   "iso2": "MN",
+   "name": "Mongolia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MR",
+   "name": "Mauritania",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MT",
+   "name": "Malta",
+   "aliases": [],
+   "subjects": 2,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 2
+  },
+  {
+   "iso2": "MU",
+   "name": "Mauritius",
+   "aliases": [],
+   "subjects": 21,
+   "lower_secondary": 21,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MV",
+   "name": "Maldives",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "MW",
+   "name": "Malawi",
+   "aliases": [],
+   "subjects": 5,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 5
+  },
+  {
+   "iso2": "MX",
+   "name": "Mexico",
+   "aliases": [],
+   "subjects": 9,
+   "lower_secondary": 3,
+   "upper_secondary": 6,
+   "secondary": 0
+  },
+  {
+   "iso2": "MY",
+   "name": "Malaysia",
+   "aliases": [],
+   "subjects": 7,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 7
+  },
+  {
+   "iso2": "MZ",
+   "name": "Mozambique",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "NA",
+   "name": "Namibia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "NE",
+   "name": "Niger",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "NG",
+   "name": "Nigeria",
+   "aliases": [],
+   "subjects": 26,
+   "lower_secondary": 11,
+   "upper_secondary": 15,
+   "secondary": 0
+  },
+  {
+   "iso2": "NI",
+   "name": "Nicaragua",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "NL",
+   "name": "Netherlands",
+   "aliases": [],
+   "subjects": 29,
+   "lower_secondary": 16,
+   "upper_secondary": 13,
+   "secondary": 0
+  },
+  {
+   "iso2": "NO",
+   "name": "Norway",
+   "aliases": [],
+   "subjects": 6,
+   "lower_secondary": 6,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "NP",
+   "name": "Nepal",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "NR",
+   "name": "Nauru",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "NZ",
+   "name": "New Zealand",
+   "aliases": [],
+   "subjects": 69,
+   "lower_secondary": 0,
+   "upper_secondary": 69,
+   "secondary": 0
+  },
+  {
+   "iso2": "OM",
+   "name": "Oman",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "PA",
+   "name": "Panama",
+   "aliases": [],
+   "subjects": 15,
+   "lower_secondary": 15,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "PE",
+   "name": "Peru",
+   "aliases": [],
+   "subjects": 9,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 9
+  },
+  {
+   "iso2": "PG",
+   "name": "Papua New Guinea",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "PH",
+   "name": "Philippines",
+   "aliases": [],
+   "subjects": 30,
+   "lower_secondary": 8,
+   "upper_secondary": 22,
+   "secondary": 0
+  },
+  {
+   "iso2": "PK",
+   "name": "Pakistan",
+   "aliases": [],
+   "subjects": 13,
+   "lower_secondary": 9,
+   "upper_secondary": 4,
+   "secondary": 0
+  },
+  {
+   "iso2": "PL",
+   "name": "Poland",
+   "aliases": [],
+   "subjects": 14,
+   "lower_secondary": 14,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "PS",
+   "name": "State of Palestine",
+   "aliases": [
+    "Palestine"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "PT",
+   "name": "Portugal",
+   "aliases": [],
+   "subjects": 5,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 5
+  },
+  {
+   "iso2": "PW",
+   "name": "Palau",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "PY",
+   "name": "Paraguay",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "QA",
+   "name": "Qatar",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "RO",
+   "name": "Romania",
+   "aliases": [],
+   "subjects": 11,
+   "lower_secondary": 0,
+   "upper_secondary": 11,
+   "secondary": 0
+  },
+  {
+   "iso2": "RS",
+   "name": "Serbia",
+   "aliases": [],
+   "subjects": 18,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 18
+  },
+  {
+   "iso2": "RU",
+   "name": "Russian Federation",
+   "aliases": [
+    "Russia"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "RW",
+   "name": "Rwanda",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SA",
+   "name": "Saudi Arabia",
+   "aliases": [],
+   "subjects": 11,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 11
+  },
+  {
+   "iso2": "SB",
+   "name": "Solomon Islands",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SC",
+   "name": "Seychelles",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SD",
+   "name": "Sudan",
+   "aliases": [],
+   "subjects": 4,
+   "lower_secondary": 0,
+   "upper_secondary": 4,
+   "secondary": 0
+  },
+  {
+   "iso2": "SE",
+   "name": "Sweden",
+   "aliases": [],
+   "subjects": 7,
+   "lower_secondary": 0,
+   "upper_secondary": 7,
+   "secondary": 0
+  },
+  {
+   "iso2": "SG",
+   "name": "Singapore",
+   "aliases": [],
+   "subjects": 17,
+   "lower_secondary": 15,
+   "upper_secondary": 2,
+   "secondary": 0
+  },
+  {
+   "iso2": "SI",
+   "name": "Slovenia",
+   "aliases": [],
+   "subjects": 14,
+   "lower_secondary": 14,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SK",
+   "name": "Slovakia",
+   "aliases": [],
+   "subjects": 3,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 3
+  },
+  {
+   "iso2": "SL",
+   "name": "Sierra Leone",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SM",
+   "name": "San Marino",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SN",
+   "name": "Senegal",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SO",
+   "name": "Somalia",
+   "aliases": [],
+   "subjects": 11,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 11
+  },
+  {
+   "iso2": "SR",
+   "name": "Suriname",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SS",
+   "name": "South Sudan",
+   "aliases": [],
+   "subjects": 9,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 9
+  },
+  {
+   "iso2": "ST",
+   "name": "Sao Tome and Principe",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SV",
+   "name": "El Salvador",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SY",
+   "name": "Syrian Arab Republic",
+   "aliases": [
+    "Syria"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "SZ",
+   "name": "Eswatini",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TD",
+   "name": "Chad",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TG",
+   "name": "Togo",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TH",
+   "name": "Thailand",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TJ",
+   "name": "Tajikistan",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TL",
+   "name": "Timor-Leste",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TM",
+   "name": "Turkmenistan",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TN",
+   "name": "Tunisia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TO",
+   "name": "Tonga",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TR",
+   "name": "Türkiye",
+   "aliases": [
+    "Turkey"
+   ],
+   "subjects": 23,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 23
+  },
+  {
+   "iso2": "TT",
+   "name": "Trinidad and Tobago",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "TV",
+   "name": "Tuvalu",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "TZ",
+   "name": "United Republic of Tanzania",
+   "aliases": [
+    "Tanzania"
+   ],
+   "subjects": 21,
+   "lower_secondary": 21,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "UA",
+   "name": "Ukraine",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "UG",
+   "name": "Uganda",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "US",
+   "name": "United States of America",
+   "aliases": [
+    "United States"
+   ],
+   "subjects": 15,
+   "lower_secondary": 0,
+   "upper_secondary": 15,
+   "secondary": 0
+  },
+  {
+   "iso2": "UY",
+   "name": "Uruguay",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "UZ",
+   "name": "Uzbekistan",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "VA",
+   "name": "Holy See",
+   "aliases": [
+    "Vatican City"
+   ],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "VC",
+   "name": "Saint Vincent and the Grenadines",
+   "aliases": [],
+   "subjects": 28,
+   "lower_secondary": 0,
+   "upper_secondary": 28,
+   "secondary": 0
+  },
+  {
+   "iso2": "VE",
+   "name": "Venezuela (Bolivarian Republic of)",
+   "aliases": [
+    "Venezuela"
+   ],
+   "subjects": 4,
+   "lower_secondary": 4,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "VN",
+   "name": "Viet Nam",
+   "aliases": [
+    "Vietnam"
+   ],
+   "subjects": 10,
+   "lower_secondary": 10,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "VU",
+   "name": "Vanuatu",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "WS",
+   "name": "Samoa",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "YE",
+   "name": "Yemen",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "ZA",
+   "name": "South Africa",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "ZM",
+   "name": "Zambia",
+   "aliases": [],
+   "subjects": 0,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 0
+  },
+  {
+   "iso2": "ZW",
+   "name": "Zimbabwe",
+   "aliases": [],
+   "subjects": 8,
+   "lower_secondary": 0,
+   "upper_secondary": 0,
+   "secondary": 8
+  }
+ ]
+}

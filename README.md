@@ -14,6 +14,8 @@ Every row cites the page or document it came from.
 | `data/subjects.csv` | the source of truth (plain CSV, one row per subject) |
 | `dist/countries.csv` | coverage per country |
 | `dist/study.json` | the same data as JSON |
+| `dist/lifeos.sql` | MariaDB dump in the LIFE-OS curriculum schema |
+| `dist/lifeos-countries.json` | country coverage with LIFE-OS display aliases |
 | `build.py` | validates the CSV and rebuilds `dist/` |
 
 Current size: **220 KB** — 1,245 subject rows across **82 of 195 countries**.
@@ -81,6 +83,45 @@ python3 build.py     # stdlib only, no dependencies
 
 It validates ISO codes, enums, URLs and duplicates, then writes `dist/study.db`,
 `dist/study.json` and `dist/countries.csv`.
+
+## LIFE-OS export
+
+`dist/lifeos.sql` targets the standalone database that LIFE-OS reads through
+`CURRICULUM_DB_NAME`. It uses the app's `countries → grades → subjects → lessons`
+schema:
+
+- `countries` and `country_aliases` map the dataset's ISO codes to display names
+  used by LIFE-OS.
+- `grades` are the three broad stages present in the CSV: `Lower secondary`,
+  `Upper secondary`, and `Secondary`.
+- `subjects` use `title_en` when present, otherwise `title_local`.
+- `lessons` is deliberately **empty**. This dataset has subject titles, not
+  lesson titles; LIFE-OS imports the subject list and the user adds topics.
+
+Load it on the app server:
+
+```sh
+mysql -u root < dist/lifeos.sql
+```
+
+Then point LIFE-OS at it:
+
+```env
+CURRICULUM_DB_NAME=study-database
+```
+
+Grant the app user read access:
+
+```sql
+GRANT SELECT ON `study-database`.* TO 'lifeos'@'localhost';
+```
+
+The app falls back to the country's education level when the user's exact
+grade name does not match a catalogue grade, so `Grade 11` can import
+`Upper secondary`. A country with no subject rows imports nothing.
+
+`dist/lifeos-countries.json` is the same coverage data with the aliases, for a
+country picker or a public coverage page.
 
 ## Add a country
 
